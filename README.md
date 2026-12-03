@@ -67,7 +67,7 @@ Tools: Power BI, Excel, DAX
   
 📜 **SUPPLY CHAIN DOMAIN SKILLS**
 - Supply Chain Foundations | LinkedIn Learning | [Certificate](https://drive.google.com/file/d/1ZFCeN9ZfgxLpJWKf7D4glK8QSk2WfpQJ/view?usp=drive_link)
-- Understanding Logistics | LinkedIn Learning | [Certificate](https://drive.google.com/file/d/1ZFCeN9ZfgxLpJWKf7D4glK8QSk2WfpQJ/view?usp=drive_link)
+- Understanding Logistics | LinkedIn Learning | [Certificate](https://drive.google.com/file/d/1YJzExZCUDwI0ABFBdl6KZ1tjyjfBp_0U/view?usp=drive_link)
   
 📚Topics: Supply Chain Operations, Manufacturing Strategies, Procurement & Supplier Management,Inventory Management, Logistics & Distribution, Vendor-Managed Inventory (VMI), Push & Pull Systems, Bullwhip Effect, Lean Manufacturing, Sustainable Supply Chains (ESG)
    
