@@ -59,8 +59,7 @@ Tools: Power BI, Excel, DAX
 - Introduction to Power BI | DataCamp | [Certificate](https://drive.google.com/file/d/1LU_hpSO0KBwCSwTmmi9n32lwBqXc-Gmt/view?usp=drive_link)
   
 🗄️ **SQL**
--  Introduction to SQL | DataCamp | [Certificate]
-  (https://drive.google.com/file/d/15RNDcGZstOod2uqvmsn4NQYBfxyymbm5/view?usp=drive_link)
+-  Introduction to SQL | DataCamp | [Certificate](https://drive.google.com/file/d/15RNDcGZstOod2uqvmsn4NQYBfxyymbm5/view?usp=drive_link)
 - Intermediate SQL | DataCamp | [Certificate](https://drive.google.com/file/d/1dA6-j0XH-5AlrsKZdy5zqqF8NKw28Yci/view?usp=sharing)
 - JOINING Data in SQL | DataCamp | [Certificate](https://drive.google.com/file/d/1nq97KlkA_yE0gTcFdeh5QTdY4VciCglQ/view?usp=drive_link)
 - SQL for Data Analysis | LinkedIn Learning | [Certificate](https://drive.google.com/file/d/14wMfPvIqhX0ehF1KHDeP6j3s2ScW7Ycq/view?usp=drive_link)
