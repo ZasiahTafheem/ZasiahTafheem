@@ -38,7 +38,7 @@ Developed an interactive Power BI dashboard to analyze sales performance, profit
 
 Developed two interactive Power BI dashboards to analyse e-commerce sales, profitability, product performance, and order fulfilment. Applied Excel, Power Query, star-schema data modelling, and DAX to transform raw transactional data into actionable business insights and recommendations for improved decision-making.
 
-🔗 [View Project] (https://github.com/ZasiahTafheem/ecommerce-sales-business-performance-powerbi)
+🔗 [View Project](https://github.com/ZasiahTafheem/ecommerce-sales-business-performance-powerbi)
 
 ## 🌱 Currently Learning
 
