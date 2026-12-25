@@ -28,12 +28,6 @@ I am an HDR Research Student at QUT, Brisbane, Australia, with a growing interes
 
 ## 📂 Featured Projects
 
-## 📈 Sales Performance Dashboard | Power BI
-
-Developed an interactive Power BI dashboard to analyze sales performance, profit trends, and key business KPIs.
-
-🔗 [View Project](https://github.com/ZasiahTafheem/executive-sales-performance-dashboard-power-bi)
-
 ## 🛒 E-commerce Sales & Business Analytics Dashboard | Power BI
 
 Developed two interactive Power BI dashboards to analyse e-commerce sales, profitability, product performance, and order fulfilment. Applied Excel, Power Query, star-schema data modelling, and DAX to transform raw transactional data into actionable business insights and recommendations for improved decision-making.
@@ -53,8 +47,6 @@ Developed two interactive Power BI dashboards to analyse e-commerce sales, profi
 - Advanced Excel
 
 ## 🌐 Connect With Me
-
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/zasiahtafheem/)
 
 - Email: zasiahtafheem1@gmail.com
 ---
