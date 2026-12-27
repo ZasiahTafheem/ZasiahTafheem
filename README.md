@@ -34,6 +34,11 @@ Developed two interactive Power BI dashboards to analyse e-commerce sales, profi
 
 🔗 [View Project](https://github.com/ZasiahTafheem/ecommerce-sales-business-performance-powerbi)
 
+## 📈 Marketing Campaign Performance & Analytics Dashboard | Power BI
+
+Developed two interactive Power BI dashboard pages to analyse advertising spend, campaign performance, conversion efficiency, and return on ad spend (ROAS) across marketing channels. Applied Excel, Power Query, and DAX to transform campaign data into actionable insights, supporting marketing budget optimisation and data-driven decision-making.
+
+🔗 [View Project](https://github.com/ZasiahTafheem/Marketing-Campaign-Performance-Advertising-Analytics-Power-BI)
 ## 🌱 Currently Learning
 
 - SQL query optimization
